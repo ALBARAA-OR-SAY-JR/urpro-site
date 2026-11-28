@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://urpro.online/sitemap.xml
