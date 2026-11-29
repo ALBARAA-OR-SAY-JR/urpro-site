@@ -2,7 +2,7 @@
 
 // >>> After you upload the installer, paste its full link between the quotes. <<<
 // Example: "https://github.com/yourname/urpro/releases/download/v0.1.0/UR-Pro-Setup.exe"
-var DOWNLOAD_URL = "";
+var DOWNLOAD_URL = "https://github.com/ALBARAA-OR-SAY-JR/urpro-site/releases/latest/download/UR-Pro-Setup.exe";
 
 (function () {
   "use strict";
